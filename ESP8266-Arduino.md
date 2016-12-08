@@ -1,0 +1,24 @@
+Libraries used:
+* Adafruit DHT sensor library v1.2.3
+    * [DHT Library 1.3.0 Does NOt Work #62](https://github.com/adafruit/DHT-sensor-library/issues/62)
+
+
+## Links
+### General
+* [a](https://github.com/nodemcu/nodemcu-devkit)
+* [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware) - lua based interactive firmware for mcu like esp8266 http://nodemcu.com
+* [NodeMCU documentation](http://nodemcu.readthedocs.io/en/master/)
+
+### Libraries
+* [Adafruit DHT sensor library](https://github.com/adafruit/DHT-sensor-library/) - Arduino library for DHT11DHT22, etc Temp & Humidity Sensors
+* [ESP8266 core for Arduino](https://github.com/esp8266/Arduino)
+* [Adafruit Arduino IDE for ESP8266 ](https://github.com/adafruit/ESP8266-Arduino)
+
+### Tutorials
+* [Programming ESP8266 ESP-12E NodeMCU Using Arduino IDE - a Tutorial](http://www.instructables.com/id/Programming-ESP8266-ESP-12E-NodeMCU-Using-Arduino-/)
+* [Complete Guide for DHT11/DHT22 Humidity and Temperature Sensor With Arduino](http://randomnerdtutorials.com/complete-guide-for-dht11dht22-humidity-and-temperature-sensor-with-arduino/)
+* [ESP8266 Temperature / Humidity Webserver](https://learn.adafruit.com/esp8266-temperature-slash-humidity-webserver/)
+* [Using NodeMCU Lua](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-nodemcu-lua)
+
+## ESP8266 ESP-12E NodeMCU Pin mapping
+![ESP8266 ESP-12E NodeMCU Pin mapping](https://cdn.instructables.com/FPV/E4YC/IKLFP40J/FPVE4YCIKLFP40J.LARGE.jpg)
