@@ -5,7 +5,7 @@ Libraries used:
 
 ## Links
 ### General
-* [a](https://github.com/nodemcu/nodemcu-devkit)
+* [NodeMCU Devkit](https://github.com/nodemcu/nodemcu-devkit)
 * [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware) - lua based interactive firmware for mcu like esp8266 http://nodemcu.com
 * [NodeMCU documentation](http://nodemcu.readthedocs.io/en/master/)
 
