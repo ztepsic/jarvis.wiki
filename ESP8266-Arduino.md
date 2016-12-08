@@ -20,5 +20,6 @@ Libraries used:
 * [ESP8266 Temperature / Humidity Webserver](https://learn.adafruit.com/esp8266-temperature-slash-humidity-webserver/)
 * [Using NodeMCU Lua](https://learn.adafruit.com/adafruit-huzzah-esp8266-breakout/using-nodemcu-lua)
 
-## ESP8266 ESP-12E NodeMCU Pin mapping
+## ESP8266 ESP-12E NodeMCU (4MBytes flash version) Pin mapping
+![NodeMCU physical pins](https://raw.githubusercontent.com/nodemcu/nodemcu-devkit/master/Documents/NodeMCU_DEVKIT_V0.9.png)
 ![ESP8266 ESP-12E NodeMCU Pin mapping](https://cdn.instructables.com/FPV/E4YC/IKLFP40J/FPVE4YCIKLFP40J.LARGE.jpg)
