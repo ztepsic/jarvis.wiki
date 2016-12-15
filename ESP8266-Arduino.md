@@ -6,8 +6,9 @@ Libraries used:
 ## Links
 ### General
 * [NodeMCU Devkit](https://github.com/nodemcu/nodemcu-devkit)
-* [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware) - lua based interactive firmware for mcu like esp8266 http://nodemcu.com
+* [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware) - lua based interactive firmware for mcu like esp8266
 * [NodeMCU documentation](http://nodemcu.readthedocs.io/en/master/)
+* [Getting started with the esp8266 (ESP-12e) ](http://www.kloppenborg.net/blog/microcontrollers/2016/08/02/getting-started-with-the-esp8266)
 
 ### Libraries
 * [Adafruit DHT sensor library](https://github.com/adafruit/DHT-sensor-library/) - Arduino library for DHT11DHT22, etc Temp & Humidity Sensors
