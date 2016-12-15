@@ -1,6 +1,9 @@
 Libraries used:
-* Adafruit DHT sensor library v1.2.3
+* [Adafruit DHT sensor library v1.2.3] (https://github.com/adafruit/DHT-sensor-library)
     * [DHT Library 1.3.0 Does NOt Work #62](https://github.com/adafruit/DHT-sensor-library/issues/62)
+* [ArduinoJson - An elegant and efficient JSON library for embedded systems.](https://github.com/bblanchon/ArduinoJson)
+* [TickerScheduler - Simple scheduler for ESP8266 Arduino based on Ticker] (https://github.com/Toshik/TickerScheduler)
+
 
 
 ## Links
