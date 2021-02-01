@@ -75,7 +75,7 @@ Libraries used:
 ### DHT22/AM2302 Digital temperature and humidity sensor module
 
 | DHT Pin | Connect to  |
-| :---: |:---:| :---:|
+| :---: |:---:|
 | 1 | 5V |
 | 2	| Any digital GPIO; also connect a 10k Ohm pull-up resistor |
 | 3	| Dont' connect |
