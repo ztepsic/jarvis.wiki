@@ -54,10 +54,17 @@ Libraries used:
 * Info
     * [NodeMCU Amica V2](https://www.hackster.io/javagoza/nodemcu-amica-v2-road-test-2e8bff)
 
-![ESP8266 ESP-12E NodeMCU - Amica - Physical pins](img/nodemcu_esp8266_amica.jpg)
-![ESP8266 ESP-12E NodeMCU - Amica - Front](img/nodemcu_esp8266_amica_front.jpg)
-![ESP8266 ESP-12E NodeMCU - Amica - Back](img/nodemcu_esp8266_amica_back.jpg)
-![ESP8266 ESP-12E NodeMCU - Amica - Pin mapping](img/nodemcu_esp8266_amica_pins.jpg)
+![ESP8266 ESP-12E NodeMCU - Amica - Physical pins](./img/nodemcu_esp8266_amica.jpg)
+[[img/nodemcu_esp8266_amica.jpg]]
+
+![ESP8266 ESP-12E NodeMCU - Amica - Front](./img/nodemcu_esp8266_amica_front.jpg)
+[[img/nodemcu_esp8266_amica_front.jpg]]
+
+![ESP8266 ESP-12E NodeMCU - Amica - Back](./img/nodemcu_esp8266_amica_back.jpg)
+[[img/nodemcu_esp8266_amica_back.jpg]]
+
+![ESP8266 ESP-12E NodeMCU - Amica - Pin mapping](./img/nodemcu_esp8266_amica_pins.jpg)
+[[img/nodemcu_esp8266_amica_pins.jpg]]
 
 ### ESP-12E (LoLin) - V3
 * Install CH340G driver
@@ -66,8 +73,11 @@ Libraries used:
 * Info
     * [Getting Started With ESP8266(LiLon NodeMCU V3) Complete Guide for IoT Startup With Example(as Server)](https://www.instructables.com/Getting-Started-With-ESP8266LiLon-NodeMCU-V3Flashi/)
 
-![ESP8266 ESP-12E NodeMCU - LoLin - Physical pins](img/nodemcu_esp8266_lolin.jpg)
-![ESP8266 ESP-12E NodeMCU - LoLin - Pin mapping](img/nodemcu_esp8266_lolin_pins.jpg)
+![ESP8266 ESP-12E NodeMCU - LoLin - Physical pins](./img/nodemcu_esp8266_lolin.jpg)
+[[img/nodemcu_esp8266_lolin.jpg]]
+
+![ESP8266 ESP-12E NodeMCU - LoLin - Pin mapping](./img/nodemcu_esp8266_lolin_pins.jpg)
+[[img/nodemcu_esp8266_lolin_pins.jpg]]
 
 ---
 
@@ -88,5 +98,6 @@ Libraries used:
 * Info
     * [OLED I2c Display With Arduino](https://www.instructables.com/Monochrome-096-i2c-OLED-display-with-arduino-SSD13/)
 
-![ESP8266 ESP-12E NodeMCU - LoLin - Pin mapping](img/I2C_SPI_128X64_OLED_SSD1306.jpg)
+![ESP8266 ESP-12E NodeMCU - LoLin - Pin mapping](./img/I2C_SPI_128X64_OLED_SSD1306.jpg)
+[[img/I2C_SPI_128X64_OLED_SSD1306.jpg]]
 

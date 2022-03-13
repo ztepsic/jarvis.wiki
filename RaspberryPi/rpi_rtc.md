@@ -10,9 +10,14 @@
 | P4 (NC)  | P7 (GPCLK0) |
 | P5 (GND) | (P9) (GND)  |
 
-![RTC DS3231 plugged in on RPI](./img/RTC_DS3231_01.jpg)
+![RTC DS3231 plugged in on RPI](./img/RTC_DS3231_01.jpg) <br />
+[[img/RTC_DS3231_01.jpg]]
+
 ![RTC DS3231 1](./img/RTC_DS3231_02.webp)
+[[img/RTC_DS3231_02.webp]]
+
 ![RTC DS3231 2](./img/RTC_DS3231_03.webp)
+[[img/RTC_DS3231_03.webp]]
 
 ### Installation on Raspberry Pi OS
 
