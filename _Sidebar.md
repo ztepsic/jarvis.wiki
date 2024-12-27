@@ -1,13 +1,20 @@
 # Contents
 
-## Jarvis
-1. [Periodically read sensor values (SensorClient) on Raspberry Pi using Cron job](./Periodically-read-sensor-values-(SensorClient)-on-Raspberry-Pi-using-Cron-job)
-2. [Run web service Jarvis when the Raspberry Pi boots](./Run-web-service-Jarvis-when-the-Raspberry-Pi-boots)
-## [Devices](./devices)
-## Raspberry Pi
-1. [Raspberry Pi pin mapping](./Raspberry-Pi-pin-mapping)
-2. [Raspberry Pi commands](./rpi_Commands)
-3. [Raspberry Pi RTC](./rpi_rtc)
-4. [Raspberry Pi Docker](./docker)
+### [Components](./Components) (Hardware)
 
-## [ESP8266 Arduino](./ESP8266-Arduino)
+## ESP
+
+- [ESPHome](./ESPHome) (Software)
+- [ESP8266](./ESP8266) (Hardware)
+
+## Raspberry Pi
+
+- [Raspberry Pi pin mapping](./Raspberry-Pi-2B_3B-pin-mapping) (Hardware)
+- [Raspberry Pi commands](./rpi_Commands)
+- [Raspberry Pi RTC](./rpi_rtc) (Hardware & Software)
+- [Raspberry Pi Docker](./rpi_docker)
+
+## Jarvis
+
+- [Periodically read sensor values (SensorClient) on Raspberry Pi using Cron job](<./Periodically-read-sensor-values-(SensorClient)-on-Raspberry-Pi-using-Cron-job>)
+- [Run web service Jarvis when the Raspberry Pi boots](./Run-web-service-Jarvis-when-the-Raspberry-Pi-boots)

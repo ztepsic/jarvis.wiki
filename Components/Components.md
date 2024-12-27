@@ -1,4 +1,4 @@
-# Devices
+# Components
 
 - DHT22/AM2302
 - SW-420 Motion Sensor Module Vibration Switch Alarm Sensor for Arduino 3.3-5V
