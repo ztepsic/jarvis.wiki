@@ -6,6 +6,7 @@
 
 - [ESPHome](./ESPHome) (Software)
 - [ESP8266](./ESP8266) (Hardware)
+- [ESP32](./ESP32) (Hardware)
 
 ## Raspberry Pi
 
