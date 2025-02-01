@@ -1,6 +1,8 @@
 # Contents
 
-### [Components](./Components) (Hardware)
+## [Components](./Components) (Hardware)
+
+## [Devices](./Devices) (Hardware & Software)
 
 ## ESP
 
